@@ -50,16 +50,19 @@ Brandon Kato, Jade Duan, Richard Cao, Samuel Salitra, Vivaan Wadhwa.
 The easiest way to run the application is using Docker Compose, which handles all dependencies and services automatically.
 
 1. **Clone the repository**:
+
    ```bash
    git clone <repository-url>
    cd code_comprehension_platform
    ```
 
 2. **Set up environment variables**:
+
    - Create a `.env` file in the root directory
    - Add your configuration (see Environment Setup below)
 
 3. **Start the application**:
+
    ```bash
    docker-compose up
    ```
@@ -70,6 +73,7 @@ The easiest way to run the application is using Docker Compose, which handles al
    - Unit Tests: `http://localhost:3000/unitTests.html`
 
 The Docker setup automatically:
+
 - Starts the Ollama LLM service
 - Builds and runs both frontend and backend
 - Sets up all necessary dependencies
@@ -79,15 +83,16 @@ The Docker setup automatically:
 For local development without Docker:
 
 1. **Install dependencies**:
+
    ```bash
    # Install root dependencies
    npm install
-   
+
    # Install backend dependencies
    cd backend
    npm install
    cd ..
-   
+
    # Install frontend dependencies
    cd frontend
    npm install
@@ -95,17 +100,20 @@ For local development without Docker:
    ```
 
 2. **Set up environment variables**:
+
    - Create a `.env` file in the root directory
    - Configure `LLM_SERVICE` (set to `a` for Anthropic, or any other value for Ollama)
    - Add API keys if using Anthropic
 
 3. **Start Ollama service** (if using Ollama):
+
    ```bash
    # Make sure Ollama is running on port 11434
    # Or use Docker: docker run -d -p 11434:11434 langchain4j/ollama-llama3:latest
    ```
 
 4. **Initialize the database**:
+
    ```bash
    npm run db
    # Or manually:
@@ -114,11 +122,13 @@ For local development without Docker:
    ```
 
 5. **Start the application**:
+
    ```bash
    npm start
    ```
 
    This will concurrently run:
+
    - Backend server on `http://localhost:3000`
    - Frontend dev server on `http://localhost:5173`
 
@@ -145,6 +155,7 @@ npm run db
 ```
 
 Or manually:
+
 ```bash
 cd backend/files
 sqlite3 app_data.db < initialize_app_data.sql
@@ -153,6 +164,7 @@ sqlite3 app_data.db < initialize_app_data.sql
 ### Test Data
 
 To load test data:
+
 ```bash
 cd backend/files
 sqlite3 app_data.db < initialize_test_data.sql
@@ -180,18 +192,21 @@ npm test
 ### Native Development
 
 Edit the `.env` file in the root directory:
+
 - Set `LLM_SERVICE=a` for Anthropic Claude
 - Set `LLM_SERVICE=o` (or any other value) for Ollama
 
 ### Docker Setup
 
 Edit `docker-compose.yml`:
+
 1. Change `LLM_SERVICE=<value>` in the app service's environment section
 2. Update the ollama service image if needed (currently `langchain4j/ollama-llama3:latest`)
 
 ## Sample Login Credentials
 
 For testing purposes:
+
 - **Username**: `test`
 - **Password**: `123456`
 
