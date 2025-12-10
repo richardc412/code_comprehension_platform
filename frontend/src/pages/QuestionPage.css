@@ -1,0 +1,194 @@
+
+
+.main-div {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  margin-top: 30px;
+}
+
+.description-div {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  align-items: flex-start;
+  margin-left: 40px;
+  max-height: 90vh;
+}
+
+.question-title {
+  font-size: xx-large;
+  font-weight: bold;
+}
+
+.question-difficulty {
+  font-size: x-large;
+  font-weight: bold;
+  margin: 0;
+}
+
+.Easy {
+  color: rgb(42, 255, 42);
+}
+
+.Medium {
+  color: rgb(255, 200, 0);
+}
+
+.Hard {
+  color: rgb(255, 0, 0);
+}
+
+.question-description {
+  text-align: start;
+  font-size: large;
+}
+
+.code-div {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  margin-right: 40px;
+}
+
+.code-block {
+  min-height: 300px;
+}
+
+.card {
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+}
+
+.code-textarea {
+  font-size: 20px;
+  height: 20vh;
+}
+
+.submit-button-question {
+  display: flex;
+  align-content: center;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  margin-left: 0px;
+  font-size: x-large;
+}
+
+.result-text {
+  font-size: x-large;
+  padding: 5px;
+  border-radius: 10px;
+  width: 120px;
+  background-color: #333333;
+  font-weight: bold;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.passed {
+  color: rgb(72, 255, 72);
+}
+
+.failed {
+  color: rgb(255, 58, 58);
+}
+
+.testcase-block {
+  background-color: #333333;
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  border-radius: 15px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.testcase-title {
+  font-size: larger;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.result-code-title {
+  font-size: x-large;
+  text-align: start;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.result-code-block {
+  width: 40vw;
+}
+
+.testcase-text {
+  font-weight: bold;
+  margin: 5px;
+  margin-left: 10px;
+}
+
+.testcase-pass {
+  font-weight: bold;
+}
+
+.testcase-code {
+  background-color: #2b2b2b;
+  font-weight: normal;
+  padding: 5px;
+  padding-top: 3px;
+  border-radius: 5px;
+}
+
+.testcase-div {
+  max-height: 50vh;
+  overflow-y: scroll;
+}
+
+.loading-text {
+  font-size: x-large;
+  font-weight: bold;
+}
+
+.attempt-text {
+  font-weight: normal;
+  font-size: smaller;
+  background-color: #333333;
+  color: grey;
+  margin-left: 20px;
+  padding: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 5px;
+}
+
+.solved {
+  color: rgb(93, 255, 93);
+  border-color: rgb(93, 255, 93);
+  border-style: solid;
+}
+
+.unsolved {
+  color: rgb(255, 209, 44);
+}
+
+.explain-code {
+  font-weight: normal;
+  font-size: smaller;
+  text-align: start;
+  margin-top: 10px;
+}
+
+.explain-div {
+  text-align: start;
+  background-color: #333333;
+  padding: 15px;
+  margin-bottom: 100px;
+  font-weight: bold;
+  font-size: larger;
+  margin-top: 10px;
+  border-radius: 10px;
+}

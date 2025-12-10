@@ -1,0 +1,10 @@
+ .table-user-info {
+    border-collapse: collapse;
+    margin: auto;
+    width: 100%;
+    border-bottom: 1px solid white;
+}
+
+.table-user-info td, th {
+    padding: 5px;
+}

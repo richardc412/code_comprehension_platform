@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mocha Tests</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://unpkg.com/mocha/mocha.css" />
+  </head>
+  <body>
+    <div id="mocha"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chai/4.2.0/chai.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mocha/8.0.1/mocha.min.js"></script>
+    <script src="https://unpkg.com/browse/web-streams-ponyfill@1.4.2/dist/polyfill.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sinon.js/18.0.0/sinon.min.js"></script>
+
+    <script class="mocha-init">
+      mocha.setup("bdd");
+      mocha.checkLeaks();
+      // mocha will report these leaks if we don't exclude them here. I actually don't know how much risk this brings, but it works for now
+      mocha.globals(['_w_tonic', '_w_fusion']);
+    </script>
+    <script class="mocha-exec" type="module">
+      import "/test/appService.test.br.js";
+      import "/test/pythonHandler.test.br.js";
+      import "/test/tokenCheck.test.br.js";
+      import "/test/chatHandler.test.br.js";
+      mocha.run();
+    </script>
+  </body>
+</html>

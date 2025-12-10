@@ -1,0 +1,50 @@
+.main-div {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    margin-top: 30px;
+  }
+  
+  .description-div {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    align-items: flex-start;
+    margin-left: 40px;
+    max-height: 90vh;
+  }
+
+  .description-div h1 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .question-list {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin-right: 40px;
+  }
+  
+  .list-item {
+    cursor: pointer;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+  }
+  
+  .list-item.solved {
+    color: rgb(93, 255, 93);
+    border-color: rgb(93, 255, 93);
+    border-style: solid;
+  }
+  
+  .list-item.unsolved {
+    color: rgb(255, 209, 44);
+  }
+  
+  .quiz-page-title {
+    font-size: large;
+    font-weight: bold;
+  }
+  

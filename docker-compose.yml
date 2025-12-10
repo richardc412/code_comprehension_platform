@@ -1,0 +1,24 @@
+services:
+  app:
+    container_name: cpsc310-app
+    build:
+      context: ./
+    ports:
+      - "3000:3000"
+      - "5173:5173"
+    volumes:
+      - ./:/user/src/app
+      - ./backend/files:/user/src/data
+      - /user/src/app/node_modules
+      - /user/src/app/frontend/node_modules
+      - /user/src/app/backend/node_modules
+    env_file:
+      - path: ./.env
+    environment:
+      - NODE_ENV=development
+      - LLM_SERVICE=o
+
+  ollama:
+    image: langchain4j/ollama-llama3:latest
+    ports:
+      - "11434:11434"

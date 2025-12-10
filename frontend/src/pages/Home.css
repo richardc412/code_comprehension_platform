@@ -1,0 +1,9 @@
+.button-div {
+  display: flex;
+  flex-direction: column;
+}
+
+.home-button {
+  margin: 5px;
+  font-size: 30px;
+}

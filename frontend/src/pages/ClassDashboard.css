@@ -1,0 +1,27 @@
+.title {
+    margin: auto;
+    font-size: 30px;
+}
+
+.sub-title {
+    margin: auto;
+    font-size: 20px;
+}
+
+.content {
+    flex: 4;
+    justify-content: space-between;
+}
+
+.tables {
+    margin: 10px;
+}
+
+.table td, th {
+    padding: 5px;
+}
+
+.table {
+    border-collapse: collapse;
+    margin: auto;
+}

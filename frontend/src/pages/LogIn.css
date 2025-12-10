@@ -1,0 +1,19 @@
+.login-button {
+    margin: 1px;
+    font-size: 20px;
+}
+
+.text-box {
+    background: transparent;
+    padding: 0;
+    height: 50px;
+    position: relative;
+    left: 0;
+    outline: none;
+    border: 1px solid #cdcdcd;
+    font-size: 26px;
+}
+
+.icon {
+    height: 50px;
+}
